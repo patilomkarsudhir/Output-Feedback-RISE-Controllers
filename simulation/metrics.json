@@ -1,0 +1,111 @@
+{
+  "twolink_ofb": {
+    "e_rms_deg": 0.0008801909872304951,
+    "de_rms_deg_s": 0.0034984463580194393,
+    "tau_rms": 3.218816429772177,
+    "tau_peak": 178.42836060654776,
+    "e0_deg": 81.02846845413956,
+    "t_below_1deg": 1.451
+  },
+  "twolink_nos": {
+    "e_rms_deg": 1.4382817418902343,
+    "de_rms_deg_s": 2.3304154284522482,
+    "tau_rms": 3.24451859182278,
+    "tau_peak": 177.52028761150135,
+    "e0_deg": 81.02846845413956,
+    "t_below_1deg": 20.0
+  },
+  "twolink_sfb": {
+    "e_rms_deg": 2.515480972763114e-09,
+    "de_rms_deg_s": 2.573205064865088e-08,
+    "tau_rms": 3.218187170129704,
+    "tau_peak": 173.1215463685261,
+    "e0_deg": 81.02846845413956,
+    "t_below_1deg": 1.451
+  },
+  "twolink_ofb_step_1e-5": {
+    "e_rms_deg": 0.013545444406250495,
+    "e2tilde_rms": 0.002138187493301556
+  },
+  "twolink_ofb_step_1e-6": {
+    "e_rms_deg": 0.0034638739168201533,
+    "e2tilde_rms": 0.0004781855259668146
+  },
+  "twolink_ofb_step_1e-7": {
+    "e_rms_deg": 0.0008801909872304951,
+    "e2tilde_rms": 0.00010947331442660522
+  },
+  "twolink_ofb_vs_sfb_max_deg": 0.0036458405705975926,
+  "twolink_e2tilde_0": 0.3535533905932738,
+  "twolink_e2tilde_t_below_0p01": 0.103,
+  "twolink_tau_absmax_after_0p5s": 8.271104049793179,
+  "twolink_f_minus_mu_t_below_1": 0.532,
+  "twolink_f_minus_mu_rms": 0.029686319840456388,
+  "twolink_f_norm_max": 18.451365795106604,
+  "uuv_ofb": {
+    "pos_rms_m": 3.840854612940041e-06,
+    "att_rms_deg": 0.00010066380774537179,
+    "force_rms": 253.16925259338007,
+    "moment_rms": 19.69686657606365,
+    "force_peak": 3174.445881685877,
+    "moment_peak": 191.6451939486289,
+    "pos0_m": 2.598076211353316,
+    "att_max_deg": 2.572039219794448,
+    "pitch_max_rad": 2.262887997e-05,
+    "f_minus_mu_rms": 0.006013716126075825,
+    "e2tilde_rms": 5.008297360619533e-05,
+    "t_below_1cm": 5.51
+  },
+  "uuv_nos": {
+    "pos_rms_m": 0.02332643191885592,
+    "att_rms_deg": 0.5908511840989914,
+    "force_rms": 258.0511968835434,
+    "moment_rms": 21.471953367396956,
+    "force_peak": 3115.928904919489,
+    "moment_peak": 160.28381924003548,
+    "pos0_m": 2.598076211353316,
+    "att_max_deg": 3.4842789849010303,
+    "pitch_max_rad": 0.02122823928,
+    "f_minus_mu_rms": 0.16805520623463469,
+    "e2tilde_rms": 4.810331087175682e-05,
+    "t_below_1cm": 40.0
+  },
+  "uuv_sfb": {
+    "pos_rms_m": 1.4247143386566974e-09,
+    "att_rms_deg": 9.636335615111099e-08,
+    "force_rms": 253.16006634023495,
+    "moment_rms": 19.693797777405017,
+    "force_peak": 3522.075879364327,
+    "moment_peak": 191.31492122437038,
+    "pos0_m": 2.598076211353316,
+    "att_max_deg": 2.5686432634569374,
+    "pitch_max_rad": 1.038030954e-05,
+    "f_minus_mu_rms": 4.383263577208704e-05,
+    "e2tilde_rms": 0.0,
+    "t_below_1cm": 5.51
+  },
+  "uuv_ofb_vs_sfb_max_m": 0.01428308394263692,
+  "uuv_f_norm_max": 1.13945629982593,
+  "uuv_ofb_step_1e-5": {
+    "pos_rms_m": 6.841355221921786e-05,
+    "att_rms_deg": 0.0018138923749678603
+  },
+  "uuv_ofb_step_1e-6": {
+    "pos_rms_m": 1.629110113947297e-05,
+    "att_rms_deg": 0.0004193516451374983
+  },
+  "uuv_ofb_step_1e-7": {
+    "pos_rms_m": 3.840854612940041e-06,
+    "att_rms_deg": 0.00010066380774537179
+  },
+  "twolink_ofb_peak": {
+    "tau_peak": 178.76649747285222,
+    "t_peak_s": 0.00712,
+    "tau_initial": 157.5578290593771
+  },
+  "uuv_ofb_peak": {
+    "force_peak": 3190.3949017683685,
+    "t_peak_s": 0.0635,
+    "force_initial": 2744.851999653169
+  }
+}
